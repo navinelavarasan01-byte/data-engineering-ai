@@ -1,0 +1,58 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# AWS and SSH credentials
+.aws/
+.ssh/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+Navin_env/
+
+# Logs and runtime state
+*.log
+monitor_state.json
+logs/
+
+# Generated outputs
+data_analyst/outputs/
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# AI model files and caches
+*.pt
+*.pth
+*.bin
+*.safetensors
+models/
+model_cache/
+
+# Backup files
+*.backup
+*.before*
+*filter_backup*
+*multi_filter_backup*
+*multistep_backup*
+*sorting_backup*
+
+# System files
+.DS_Store
+Thumbs.db
+*_backup.py
