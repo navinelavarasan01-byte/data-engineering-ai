@@ -1,0 +1,11 @@
+employee_id,store_id,attendance_date,attendance_status,check_in_time,check_out_time
+E001,S001,2026-01-05,Present,09:00,18:00
+E002,S001,2026-01-05,Present,09:15,18:15
+E003,S002,2026-01-05,Present,09:00,17:00
+E004,S002,2026-01-05,Present,09:30,19:00
+E005,S003,2026-01-05,Present,09:00,18:30
+E006,S004,2026-01-05,Present,10:00,18:00
+E007,S005,2026-01-05,Absent,,
+E008,S006,2026-01-05,Present,09:00,17:30
+E009,S007,2026-01-05,Leave,,
+E010,S008,2026-01-05,Present,09:00,18:00

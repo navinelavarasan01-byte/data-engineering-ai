@@ -1,0 +1,11 @@
+store_id,store_name,store_type,city,state,country,region,opening_date,is_active
+S001,Chennai Central,Flagship,Chennai,Tamil Nadu,India,South,2020-01-15,True
+S002,Bangalore Mall,Shopping Mall,Bangalore,Karnataka,India,South,2021-03-10,True
+S003,Hyderabad Plaza,Shopping Mall,Hyderabad,Telangana,India,South,2021-07-20,True
+S004,Mumbai Central,Flagship,Mumbai,Maharashtra,India,West,2019-05-12,True
+S005,Delhi Market,Retail Store,Delhi,Delhi,India,North,2022-02-18,True
+S006,Kochi Outlet,Retail Store,Kochi,Kerala,India,South,2022-08-25,True
+S007,Pune Store,Retail Store,Pune,Maharashtra,India,West,2023-01-05,True
+S008,Coimbatore Plaza,Shopping Mall,Coimbatore,Tamil Nadu,India,South,2023-06-15,True
+S009,Kolkata Central,Flagship,Kolkata,West Bengal,India,East,2020-11-30,True
+S010,Jaipur Outlet,Retail Store,Jaipur,Rajasthan,India,North,2024-04-01,True

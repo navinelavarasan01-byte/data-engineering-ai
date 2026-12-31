@@ -56,3 +56,9 @@ model_cache/
 .DS_Store
 Thumbs.db
 *_backup.py
+
+# Generated Delta Lake data
+delta_lake_learning/data/
+**/_delta_log/
+*.parquet
+*.crc

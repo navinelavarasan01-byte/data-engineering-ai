@@ -1,0 +1,11 @@
+product_id,product_name,category,subcategory,brand,unit_price
+P001,Laptop,Electronics,Computers,Dell,55000
+P002,Wireless Mouse,Electronics,Accessories,Logitech,800
+P003,Mechanical Keyboard,Electronics,Accessories,HP,2500
+P004,Smartphone,Electronics,Mobile,Samsung,25000
+P005,Office Chair,Furniture,Chairs,Green Soul,6500
+P006,Office Desk,Furniture,Tables,Godrej,12000
+P007,Headphones,Electronics,Audio,Boat,1800
+P008,Monitor,Electronics,Displays,LG,14500
+P009,Printer,Electronics,Office Devices,Canon,9500
+P010,Notebook,Stationery,Paper,Classmate,80

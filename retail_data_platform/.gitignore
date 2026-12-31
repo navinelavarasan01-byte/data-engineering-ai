@@ -1,0 +1,45 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+venv/
+.venv/
+Navin_env/
+
+# Logs
+logs/
+*.log
+
+# Generated data
+datasets/raw/*
+datasets/processed/*
+datasets/test/*
+
+# Include fictional raw sample CSV files
+!datasets/raw/*.csv
+
+!datasets/raw/.gitkeep
+!datasets/processed/.gitkeep
+!datasets/test/.gitkeep
+
+# Spark and Delta temporary files
+.sparkStaging/
+metastore_db/
+spark-warehouse/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
